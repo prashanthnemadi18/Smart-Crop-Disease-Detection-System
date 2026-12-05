@@ -12,11 +12,11 @@
     }
   ],
   "env": {
-    "VITE_API_URL": "https://smart-crop-disease-detection-system-wi5u.onrender.com"
+    "VITE_API_URL": "https://smart-crop-disease-detection-system-wt5u.onrender.com"
   },
   "build": {
     "env": {
-      "VITE_API_URL": "https://smart-crop-disease-detection-system-wi5u.onrender.com"
+      "VITE_API_URL": "https://smart-crop-disease-detection-system-wt5u.onrender.com"
     }
   }
 }
