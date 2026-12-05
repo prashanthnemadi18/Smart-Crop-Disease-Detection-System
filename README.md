@@ -4,7 +4,7 @@ AI-powered crop disease detection using Google Gemini AI with intelligent image 
 
 ## 🌐 Live Demo
 
-- **Frontend**: https://frontend-react-phi-wheat.vercel.app
+- **Frontend**: https://agroguardai.vercel.app
 - **Backend API**: https://smart-crop-disease-detection-system-wt5u.onrender.com
 - **GitHub**: https://github.com/prashanthnemadi18/Smart-Crop-Disease-Detection-System
 
