@@ -1,6 +1,12 @@
 # 🌾 AgroGuard AI - Smart Crop Disease Detection System
 
-AI-powered crop disease detection using CNN with intelligent image analysis.
+AI-powered crop disease detection using Google Gemini AI with intelligent image analysis.
+
+## 🌐 Live Demo
+
+- **Frontend**: https://frontend-react-phi-wheat.vercel.app
+- **Backend API**: https://smart-crop-disease-detection-system-wi5u.onrender.com
+- **GitHub**: https://github.com/prashanthnemadi18/Smart-Crop-Disease-Detection-System
 
 ## 📋 Project Overview
 
